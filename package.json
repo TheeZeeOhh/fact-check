@@ -1,0 +1,18 @@
+{
+  "name": "irn-fact-check",
+  "version": "0.1.0",
+  "description": "Fact-check drop-in for irn-cli — local scan, verified-facts DB, gated live verify",
+  "type": "module",
+  "main": "src/commands/facts.js",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/.bin/jest"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0",
+    "glob": "^11.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

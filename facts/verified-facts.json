@@ -1,0 +1,45 @@
+{
+  "_comment": "Verified facts DB for IRN content. status: verified | flagged | disputed. Flagged/disputed entries still match on every hit by design — stops bad stats from quietly reappearing in drafts.",
+  "facts": [
+    {
+      "id": "reentry-employment-barrier",
+      "claim": "People with felony records face an unemployment rate of over 27% upon release",
+      "status": "verified",
+      "source": "Prison Policy Initiative, 2018 — 'Out of Prison & Out of Work'",
+      "tags": ["reentry", "employment", "statistics"],
+      "notes": "27.3% specifically. Cite source when using."
+    },
+    {
+      "id": "trans-incarceration-rate",
+      "claim": "Transgender people are incarcerated at 10 times the rate of the general population",
+      "status": "flagged",
+      "source": "Unverified — circulates widely but sourcing is unclear",
+      "tags": ["trans", "incarceration", "statistics"],
+      "notes": "Do not use without a primary source. National Center for Trans Equality 2015 survey shows elevated rates but not this specific figure."
+    },
+    {
+      "id": "pretrial-detention-72hr",
+      "claim": "72-hour SLA for pretrial detention review",
+      "status": "disputed",
+      "source": "Jurisdiction-dependent — not a universal standard",
+      "tags": ["pretrial", "detention", "policy"],
+      "notes": "Varies by state and county. Confirm the specific jurisdiction before citing."
+    },
+    {
+      "id": "reentry-housing-barrier",
+      "claim": "1 in 5 formerly incarcerated people experience homelessness",
+      "status": "verified",
+      "source": "Prison Policy Initiative, 2022 — 'Housing & Homelessness'",
+      "tags": ["reentry", "housing", "statistics"],
+      "notes": "Specific to the first year post-release."
+    },
+    {
+      "id": "1500hrs-stat",
+      "claim": "1500 hours of programming required for parole eligibility",
+      "status": "flagged",
+      "source": "Unverified — appeared in IRN draft materials",
+      "tags": ["parole", "programming", "statistics"],
+      "notes": "Could not confirm this figure against Maryland DOC or federal BOP policy. Do not publish without verification."
+    }
+  ]
+}
